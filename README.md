@@ -1,2 +1,0 @@
-# wsdmatty.github.io
-AsylumTech 
